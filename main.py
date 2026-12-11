@@ -38,6 +38,6 @@ cam.capture_jpg() # Send a command to the camera to capture the photo - saving i
 
 sleep_ms(50)
 
-cam.save_jpg('image.jpg') # ...seperately
+cam.save_jpg('image.jpg') # ...separately
 
 onboard_LED.off()
